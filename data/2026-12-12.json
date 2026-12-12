@@ -11,7 +11,7 @@
       "name": "context-mode",
       "language": "JavaScript",
       "stars_today": 1273,
-      "stars_total": 37402,
+      "stars_total": 37405,
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "url": "https://github.com/mksglu/context-mode"
     },
@@ -22,7 +22,7 @@
       "name": "gpui",
       "language": "Rust",
       "stars_today": 648,
-      "stars_total": 5696,
+      "stars_total": 5700,
       "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "url": "https://github.com/zed-industries/gpui"
     },
@@ -33,7 +33,7 @@
       "name": "LangBot",
       "language": "Python",
       "stars_today": 926,
-      "stars_total": 23528,
+      "stars_total": 23530,
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "url": "https://github.com/langbot-app/LangBot"
     },
@@ -44,7 +44,7 @@
       "name": "ARTEX",
       "language": "Go",
       "stars_today": 1501,
-      "stars_total": 38543,
+      "stars_total": 38550,
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "url": "https://github.com/BaaRai/ARTEX"
     },
@@ -66,7 +66,7 @@
       "name": "security-audit-skill",
       "language": "JavaScript",
       "stars_today": 1418,
-      "stars_total": 85843,
+      "stars_total": 85848,
       "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
       "url": "https://github.com/cloudflare/security-audit-skill"
     },
@@ -77,7 +77,7 @@
       "name": "worldmonitor",
       "language": "TypeScript",
       "stars_today": 608,
-      "stars_total": 93217,
+      "stars_total": 93219,
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "url": "https://github.com/koala73/worldmonitor"
     },
@@ -99,7 +99,7 @@
       "name": "hermes-agent",
       "language": "Python",
       "stars_today": 336,
-      "stars_total": 270845,
+      "stars_total": 270848,
       "description": "The agent that grows with you",
       "url": "https://github.com/NousResearch/hermes-agent"
     },
@@ -110,7 +110,7 @@
       "name": "ponytail",
       "language": "JavaScript",
       "stars_today": 1110,
-      "stars_total": 209964,
+      "stars_total": 209970,
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "url": "https://github.com/DietrichGebert/ponytail"
     },
@@ -121,7 +121,7 @@
       "name": "router",
       "language": "Go",
       "stars_today": 293,
-      "stars_total": 6145,
+      "stars_total": 6147,
       "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
       "url": "https://github.com/weave-os/router"
     },
@@ -132,7 +132,7 @@
       "name": "Hentai-Park",
       "language": "TypeScript",
       "stars_today": 1638,
-      "stars_total": 9064,
+      "stars_total": 9068,
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "url": "https://github.com/twobirdsfly/Hentai-Park"
     }
