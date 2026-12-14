@@ -13,7 +13,8 @@
       "stars_today": 1059,
       "stars_total": 39181,
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "url": "https://github.com/mksglu/context-mode"
+      "url": "https://github.com/mksglu/context-mode",
+      "theme": "AI Agent 与技能"
     },
     {
       "rank": 2,
@@ -24,7 +25,8 @@
       "stars_today": 1316,
       "stars_total": 212093,
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "url": "https://github.com/DietrichGebert/ponytail"
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "theme": "AI Agent 与技能"
     },
     {
       "rank": 3,
@@ -35,7 +37,8 @@
       "stars_today": 820,
       "stars_total": 87092,
       "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "url": "https://github.com/cloudflare/security-audit-skill"
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "theme": "安全与情报"
     },
     {
       "rank": 4,
@@ -46,7 +49,8 @@
       "stars_today": 1646,
       "stars_total": 11944,
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "url": "https://github.com/twobirdsfly/Hentai-Park"
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "theme": "其他"
     },
     {
       "rank": 5,
@@ -57,7 +61,8 @@
       "stars_today": 604,
       "stars_total": 94236,
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "url": "https://github.com/koala73/worldmonitor"
+      "url": "https://github.com/koala73/worldmonitor",
+      "theme": "垂直数据智能"
     },
     {
       "rank": 6,
@@ -68,7 +73,8 @@
       "stars_today": 83,
       "stars_total": 53465,
       "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "url": "https://github.com/KeygraphHQ/shannon"
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "theme": "安全与情报"
     },
     {
       "rank": 7,
@@ -79,7 +85,8 @@
       "stars_today": 202,
       "stars_total": 40243,
       "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
-      "url": "https://github.com/AlexsJones/llmfit"
+      "url": "https://github.com/AlexsJones/llmfit",
+      "theme": "本地模型与推理"
     },
     {
       "rank": 8,
@@ -90,7 +97,8 @@
       "stars_today": 576,
       "stars_total": 271705,
       "description": "The agent that grows with you",
-      "url": "https://github.com/NousResearch/hermes-agent"
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "theme": "AI Agent 与技能"
     },
     {
       "rank": 9,
@@ -101,7 +109,8 @@
       "stars_today": 67,
       "stars_total": 49102,
       "description": "Kronos: A Foundation Model for the Language of Financial Markets",
-      "url": "https://github.com/shiyu-coder/Kronos"
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "theme": "垂直数据智能"
     },
     {
       "rank": 10,
@@ -112,7 +121,8 @@
       "stars_today": 31,
       "stars_total": 10316,
       "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
-      "url": "https://github.com/MervinPraison/PraisonAI"
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "theme": "AI Agent 与技能"
     },
     {
       "rank": 11,
@@ -123,7 +133,8 @@
       "stars_today": 67,
       "stars_total": 10912,
       "description": "An OSINT tool to search for accounts by username and email in social networks.",
-      "url": "https://github.com/antoniaci/blackbird"
+      "url": "https://github.com/antoniaci/blackbird",
+      "theme": "安全与情报"
     },
     {
       "rank": 12,
@@ -134,7 +145,8 @@
       "stars_today": 134,
       "stars_total": 4257,
       "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
-      "url": "https://github.com/abhinavxd/libredesk"
+      "url": "https://github.com/abhinavxd/libredesk",
+      "theme": "其他"
     }
   ]
 }

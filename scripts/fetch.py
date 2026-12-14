@@ -3,8 +3,8 @@
 
 零第三方依赖，只用标准库。本地和 GitHub Actions 都能跑。
 输出：
-  data/YYYY-MM-DD.json   当日结构化数据
-  README.md              自动渲染的最新榜单
+  data/YYYY-MM-DD.json   当日结构化数据（含主题分类）
+  README.md              自动渲染的最新榜单 + 主题聚类视图
 """
 from __future__ import annotations
 
@@ -47,6 +47,82 @@ LANG_DISPLAY = {
     "PHP": "PHP",
     "Ruby": "Ruby",
 }
+
+# 主题分类规则：顺序即优先级（同分时排前的胜出）。
+# 关键词全部小写，匹配对象是 "仓库名 + 描述"。
+THEME_RULES: list[tuple[str, list[str]]] = [
+    (
+        "安全与情报",
+        [
+            "security", "pentest", "pentester", "pentesting", "penetration",
+            "vulnerability", "exploit", "osint", "audit", "ctf", "malware",
+            "intrusion",
+        ],
+    ),
+    (
+        "AI Agent 与技能",
+        [
+            "agent", "skill", "mcp", "context window", "prompt",
+            "coding-agent", "coding agent", "multi-agent", "workflow",
+        ],
+    ),
+    (
+        "本地模型与推理",
+        [
+            "llm", "inference", "ollama", "hardware", "provider",
+            "quantization", "gguf", "local-first",
+        ],
+    ),
+    (
+        "垂直数据智能",
+        [
+            "finance", "financial", "market", "trading", "geopolitics",
+            "intelligence", "risk", "health", "medical", "weather",
+        ],
+    ),
+    (
+        "数据与存储",
+        [
+            "database", "sql", "sqlite", "postgres", "redis", "storage",
+            "vector", "index", "search engine",
+        ],
+    ),
+    (
+        "前端与界面",
+        [
+            "ui", "frontend", "react", "vue", "svelte", "css",
+            "component", "design system", "dashboard",
+        ],
+    ),
+    (
+        "开发者工具",
+        [
+            "cli", "sdk", "framework", "editor", "git", "terminal",
+            "compiler", "runtime", "debugger", "build tool",
+        ],
+    ),
+]
+
+OTHER_THEME = "其他"
+
+
+# 安全主题权重略高：安全类描述通常会同时提到 agent/skill 等词，
+# 不加权会被归到 "AI Agent 与技能"。
+THEME_WEIGHTS = {"安全与情报": 1.5}
+
+
+def classify(repo: str, description: str) -> str:
+    """按关键词打分归类（词边界匹配，允许复数）；同分时按 THEME_RULES 顺序优先。"""
+    text = f"{repo} {description}".lower()
+    best_theme, best_score = OTHER_THEME, 0.0
+    for theme, keywords in THEME_RULES:
+        hits = sum(
+            1 for kw in keywords if re.search(r"\b" + re.escape(kw) + r"s?\b", text)
+        )
+        score = hits * THEME_WEIGHTS.get(theme, 1.0)
+        if score > best_score:
+            best_theme, best_score = theme, score
+    return best_theme
 
 
 def fetch(since: str = "daily") -> str:
@@ -102,16 +178,30 @@ def parse(html: str, since: str) -> list[dict]:
                 "stars_today": stars_today,
                 "stars_total": stars_total,
                 "description": desc,
+                "theme": classify(repo, desc),
                 "url": f"https://github.com/{repo}",
             }
         )
     return rows
 
 
+def group_by_theme(repos: list[dict]) -> list[dict]:
+    """按主题聚合，按主题内合计今日 star 降序。"""
+    groups: dict[str, dict] = {}
+    for r in repos:
+        theme = r.get("theme") or classify(r["repo"], r["description"])
+        g = groups.setdefault(theme, {"theme": theme, "count": 0, "stars_today": 0, "repos": []})
+        g["count"] += 1
+        g["stars_today"] += r["stars_today"]
+        g["repos"].append(r)
+    result = list(groups.values())
+    result.sort(key=lambda g: -g["stars_today"])
+    return result
+
+
 def render_readme(today: str, repos: list[dict], history: list[str]) -> str:
     n = len(repos)
     total_gain = sum(r["stars_today"] for r in repos)
-    top = repos[0] if repos else None
 
     lines = [
         '<div align="center">',
@@ -126,13 +216,14 @@ def render_readme(today: str, repos: list[dict], history: list[str]) -> str:
         "</div>",
         "",
         "> 每天 UTC 00:30 自动抓取 github.com/trending 日榜，结构化存档，历史可在 `data/` 查看。",
+        "> 每项带主题标签，按主题聚合的视图见下方「主题聚类」。",
         "",
         "---",
         "",
         "## 今日榜单",
         "",
-        "| # | 项目 | 语言 | 今日 | 总星 | 一句话 |",
-        "| :-: | :--- | :--- | ---: | ---: | :--- |",
+        "| # | 项目 | 语言 | 今日 | 总星 | 主题 | 一句话 |",
+        "| :-: | :--- | :--- | ---: | ---: | :--- | :--- |",
     ]
 
     for r in repos:
@@ -140,10 +231,26 @@ def render_readme(today: str, repos: list[dict], history: list[str]) -> str:
         desc = r["description"].replace("|", "\\|")
         if len(desc) > 110:
             desc = desc[:107] + "…"
+        theme = r.get("theme", "其他")
         lines.append(
             f'| {r["rank"]} | [**{r["name"]}**]({r["url"]})<br/><sub>{r["owner"]}</sub> '
-            f'| {lang} | +{r["stars_today"]:,} | {r["stars_total"]:,} | {desc} |'
+            f'| {lang} | +{r["stars_today"]:,} | {r["stars_total"]:,} | {theme} | {desc} |'
         )
+
+    # 主题聚类视图
+    groups = group_by_theme(repos)
+    lines += [
+        "",
+        "---",
+        "",
+        "## 主题聚类",
+        "",
+        "| 主题 | 项目数 | 今日 +star | 项目 |",
+        "| :--- | ---: | ---: | :--- |",
+    ]
+    for g in groups:
+        names = "、".join(f'[{r["repo"]}]({r["url"]})' for r in g["repos"])
+        lines.append(f'| **{g["theme"]}** | {g["count"]} | +{g["stars_today"]:,} | {names} |')
 
     lines += [
         "",
@@ -159,6 +266,16 @@ def render_readme(today: str, repos: list[dict], history: list[str]) -> str:
         lines.append("- 暂无历史数据")
 
     lines += [
+        "",
+        "---",
+        "",
+        "## MCP Server",
+        "",
+        "本仓库的数据也可作为 MCP server 给 agent 查询（stdio，纯标准库）：",
+        "",
+        "```json",
+        "{\"mcpServers\":{\"trending-daily\":{\"command\":\"python\",\"args\":[\"scripts/mcp_server.py\"]}}}",
+        "```",
         "",
         "---",
         "",
