@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-14",
+  "since": "daily",
+  "count": 12,
+  "total_stars_today": 6605,
+  "repositories": [
+    {
+      "rank": 1,
+      "repo": "mksglu/context-mode",
+      "owner": "mksglu",
+      "name": "context-mode",
+      "language": "JavaScript",
+      "stars_today": 1059,
+      "stars_total": 39181,
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "url": "https://github.com/mksglu/context-mode"
+    },
+    {
+      "rank": 2,
+      "repo": "DietrichGebert/ponytail",
+      "owner": "DietrichGebert",
+      "name": "ponytail",
+      "language": "JavaScript",
+      "stars_today": 1316,
+      "stars_total": 212093,
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "url": "https://github.com/DietrichGebert/ponytail"
+    },
+    {
+      "rank": 3,
+      "repo": "cloudflare/security-audit-skill",
+      "owner": "cloudflare",
+      "name": "security-audit-skill",
+      "language": "JavaScript",
+      "stars_today": 820,
+      "stars_total": 87092,
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "url": "https://github.com/cloudflare/security-audit-skill"
+    },
+    {
+      "rank": 4,
+      "repo": "twobirdsfly/Hentai-Park",
+      "owner": "twobirdsfly",
+      "name": "Hentai-Park",
+      "language": "TypeScript",
+      "stars_today": 1646,
+      "stars_total": 11944,
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "url": "https://github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+      "rank": 5,
+      "repo": "koala73/worldmonitor",
+      "owner": "koala73",
+      "name": "worldmonitor",
+      "language": "TypeScript",
+      "stars_today": 604,
+      "stars_total": 94236,
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "url": "https://github.com/koala73/worldmonitor"
+    },
+    {
+      "rank": 6,
+      "repo": "KeygraphHQ/shannon",
+      "owner": "KeygraphHQ",
+      "name": "shannon",
+      "language": "TypeScript",
+      "stars_today": 83,
+      "stars_total": 53465,
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "url": "https://github.com/KeygraphHQ/shannon"
+    },
+    {
+      "rank": 7,
+      "repo": "AlexsJones/llmfit",
+      "owner": "AlexsJones",
+      "name": "llmfit",
+      "language": "Rust",
+      "stars_today": 202,
+      "stars_total": 40243,
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "url": "https://github.com/AlexsJones/llmfit"
+    },
+    {
+      "rank": 8,
+      "repo": "NousResearch/hermes-agent",
+      "owner": "NousResearch",
+      "name": "hermes-agent",
+      "language": "Python",
+      "stars_today": 576,
+      "stars_total": 271705,
+      "description": "The agent that grows with you",
+      "url": "https://github.com/NousResearch/hermes-agent"
+    },
+    {
+      "rank": 9,
+      "repo": "shiyu-coder/Kronos",
+      "owner": "shiyu-coder",
+      "name": "Kronos",
+      "language": "Python",
+      "stars_today": 67,
+      "stars_total": 49102,
+      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "url": "https://github.com/shiyu-coder/Kronos"
+    },
+    {
+      "rank": 10,
+      "repo": "MervinPraison/PraisonAI",
+      "owner": "MervinPraison",
+      "name": "PraisonAI",
+      "language": "Python",
+      "stars_today": 31,
+      "stars_total": 10316,
+      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "url": "https://github.com/MervinPraison/PraisonAI"
+    },
+    {
+      "rank": 11,
+      "repo": "antoniaci/blackbird",
+      "owner": "antoniaci",
+      "name": "blackbird",
+      "language": "Python",
+      "stars_today": 67,
+      "stars_total": 10912,
+      "description": "An OSINT tool to search for accounts by username and email in social networks.",
+      "url": "https://github.com/antoniaci/blackbird"
+    },
+    {
+      "rank": 12,
+      "repo": "abhinavxd/libredesk",
+      "owner": "abhinavxd",
+      "name": "libredesk",
+      "language": "Go",
+      "stars_today": 134,
+      "stars_total": 4257,
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "url": "https://github.com/abhinavxd/libredesk"
+    }
+  ]
+}
