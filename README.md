@@ -2,7 +2,7 @@
 
 # GitHub Trending · 每日榜
 
-**2026-12-16** ｜ 收录 11 个项目 ｜ 今日合计 **+12,732** star
+**2026-12-16** ｜ 收录 12 个项目 ｜ 今日合计 **+9,477** star
 
 <a href="https://github.com/dzkjdxzsxy-zzf/trending-daily/actions"><img src="https://img.shields.io/badge/updated-daily-58a6ff?style=flat-square" /></a>
 <img src="https://img.shields.io/github/last-commit/dzkjdxzsxy-zzf/trending-daily?style=flat-square&color=58a6ff" />
@@ -18,17 +18,18 @@
 
 | # | 项目 | 语言 | 今日 | 总星 | 主题 | 一句话 |
 | :-: | :--- | :--- | ---: | ---: | :--- | :--- |
-| 1 | [**Decepticon**](https://github.com/BitterSecurity/Decepticon)<br/><sub>BitterSecurity</sub> | Python | +1,685 | 16,401 | AI Agent 与技能 | Autonomous Hacking Agent for Red Team |
-| 2 | [**hyperframes**](https://github.com/heygen-com/hyperframes)<br/><sub>heygen-com</sub> | TypeScript | +3,193 | 107,049 | 开发者工具 | Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex … |
-| 3 | [**hermes-agent**](https://github.com/NousResearch/hermes-agent)<br/><sub>NousResearch</sub> | Python | +672 | 273,110 | AI Agent 与技能 | The agent that grows with you |
-| 4 | [**horizon**](https://github.com/horizon-rust/horizon)<br/><sub>horizon-rust</sub> | Rust | +1,216 | 14,124 | 其他 | Minecraft 26.3 rewritten in Rust. |
-| 5 | [**Hentai-Park**](https://github.com/twobirdsfly/Hentai-Park)<br/><sub>twobirdsfly</sub> | TypeScript | +2,654 | 17,615 | 其他 | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 \| Cross-platform adult content client for ima… |
-| 6 | [**superpowers**](https://github.com/obra/superpowers)<br/><sub>obra</sub> | Shell | +588 | 338,632 | AI Agent 与技能 | An agentic skills framework & software development methodology that works. |
-| 7 | [**context-mode**](https://github.com/mksglu/context-mode)<br/><sub>mksglu</sub> | JavaScript | +968 | 41,317 | AI Agent 与技能 | Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS… |
-| 8 | [**Kronos**](https://github.com/shiyu-coder/Kronos)<br/><sub>shiyu-coder</sub> | Python | +76 | 49,507 | 垂直数据智能 | Kronos: A Foundation Model for the Language of Financial Markets |
-| 9 | [**skills**](https://github.com/mattpocock/skills)<br/><sub>mattpocock</sub> | Shell | +953 | 348,483 | AI Agent 与技能 | Skills for Real Engineers. Straight from my .agents directory. |
-| 10 | [**rusty-teams**](https://github.com/danieldaeschle/rusty-teams)<br/><sub>danieldaeschle</sub> | Rust | +621 | 1,966 | 其他 | A fast, native Microsoft Teams chat client. |
-| 11 | [**plugins**](https://github.com/openai/plugins)<br/><sub>openai</sub> | JavaScript | +106 | 9,300 | 其他 | OpenAI Plugins |
+| 1 | [**plugins**](https://github.com/openai/plugins)<br/><sub>openai</sub> | JavaScript | +621 | 9,489 | 其他 | OpenAI Plugins |
+| 2 | [**rusty-teams**](https://github.com/danieldaeschle/rusty-teams)<br/><sub>danieldaeschle</sub> | Rust | +830 | 2,233 | 其他 | A fast, native Microsoft Teams chat client. |
+| 3 | [**hyperframes**](https://github.com/heygen-com/hyperframes)<br/><sub>heygen-com</sub> | TypeScript | +2,126 | 107,794 | 开发者工具 | Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex … |
+| 4 | [**claude-code-best-practice**](https://github.com/shanraisshan/claude-code-best-practice)<br/><sub>shanraisshan</sub> | HTML | +160 | 70,670 | 其他 | from vibe coding to agentic engineering - practice makes claude perfect |
+| 5 | [**skills**](https://github.com/mattpocock/skills)<br/><sub>mattpocock</sub> | Shell | +1,313 | 348,972 | AI Agent 与技能 | Skills for Real Engineers. Straight from my .agents directory. |
+| 6 | [**Decepticon**](https://github.com/BitterSecurity/Decepticon)<br/><sub>BitterSecurity</sub> | Python | +2,615 | 17,160 | AI Agent 与技能 | Autonomous Hacking Agent for Red Team |
+| 7 | [**passenger**](https://github.com/Zaneris/passenger)<br/><sub>Zaneris</sub> | C# | +521 | 1,661 | AI Agent 与技能 | An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered edi… |
+| 8 | [**horizon**](https://github.com/horizon-rust/horizon)<br/><sub>horizon-rust</sub> | Rust | +1,040 | 14,467 | 其他 | Minecraft 26.3 rewritten in Rust. |
+| 9 | [**production-agentic-rag-course**](https://github.com/jamwithai/production-agentic-rag-course)<br/><sub>jamwithai</sub> | Python | +170 | 10,685 | 其他 |  |
+| 10 | [**vllm-ascend**](https://github.com/vllm-project/vllm-ascend)<br/><sub>vllm-project</sub> | Python | +6 | 3,294 | 本地模型与推理 | Community maintained hardware plugin for vLLM on Huawei Ascend |
+| 11 | [**trivy**](https://github.com/aquasecurity/trivy)<br/><sub>aquasecurity</sub> | Go | +48 | 40,300 | 其他 | Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds… |
+| 12 | [**fiber**](https://github.com/gofiber/fiber)<br/><sub>gofiber</sub> | Go | +27 | 40,461 | 开发者工具 | ⚡️ Express inspired web framework written in Go |
 
 ---
 
@@ -36,10 +37,10 @@
 
 | 主题 | 项目数 | 今日 +star | 项目 |
 | :--- | ---: | ---: | :--- |
-| **AI Agent 与技能** | 5 | +4,866 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)、[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)、[obra/superpowers](https://github.com/obra/superpowers)、[mksglu/context-mode](https://github.com/mksglu/context-mode)、[mattpocock/skills](https://github.com/mattpocock/skills) |
-| **其他** | 4 | +4,597 | [horizon-rust/horizon](https://github.com/horizon-rust/horizon)、[twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)、[danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams)、[openai/plugins](https://github.com/openai/plugins) |
-| **开发者工具** | 1 | +3,193 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) |
-| **垂直数据智能** | 1 | +76 | [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) |
+| **AI Agent 与技能** | 3 | +4,449 | [mattpocock/skills](https://github.com/mattpocock/skills)、[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)、[Zaneris/passenger](https://github.com/Zaneris/passenger) |
+| **其他** | 6 | +2,869 | [openai/plugins](https://github.com/openai/plugins)、[danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams)、[shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)、[horizon-rust/horizon](https://github.com/horizon-rust/horizon)、[jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course)、[aquasecurity/trivy](https://github.com/aquasecurity/trivy) |
+| **开发者工具** | 2 | +2,153 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)、[gofiber/fiber](https://github.com/gofiber/fiber) |
+| **本地模型与推理** | 1 | +6 | [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend) |
 
 ---
 
