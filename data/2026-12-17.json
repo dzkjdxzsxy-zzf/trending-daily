@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-17",
+  "since": "daily",
+  "count": 12,
+  "total_stars_today": 10066,
+  "repositories": [
+    {
+      "rank": 1,
+      "repo": "openai/plugins",
+      "owner": "openai",
+      "name": "plugins",
+      "language": "JavaScript",
+      "stars_today": 620,
+      "stars_total": 10412,
+      "description": "OpenAI Plugins",
+      "theme": "其他",
+      "url": "https://github.com/openai/plugins"
+    },
+    {
+      "rank": 2,
+      "repo": "danieldaeschle/rusty-teams",
+      "owner": "danieldaeschle",
+      "name": "rusty-teams",
+      "language": "Rust",
+      "stars_today": 825,
+      "stars_total": 2734,
+      "description": "A fast, native Microsoft Teams chat client.",
+      "theme": "其他",
+      "url": "https://github.com/danieldaeschle/rusty-teams"
+    },
+    {
+      "rank": 3,
+      "repo": "heygen-com/hyperframes",
+      "owner": "heygen-com",
+      "name": "hyperframes",
+      "language": "TypeScript",
+      "stars_today": 2118,
+      "stars_total": 108987,
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "theme": "开发者工具",
+      "url": "https://github.com/heygen-com/hyperframes"
+    },
+    {
+      "rank": 4,
+      "repo": "shanraisshan/claude-code-best-practice",
+      "owner": "shanraisshan",
+      "name": "claude-code-best-practice",
+      "language": "HTML",
+      "stars_today": 753,
+      "stars_total": 71616,
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "theme": "其他",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice"
+    },
+    {
+      "rank": 5,
+      "repo": "mattpocock/skills",
+      "owner": "mattpocock",
+      "name": "skills",
+      "language": "Shell",
+      "stars_today": 1313,
+      "stars_total": 349943,
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "theme": "AI Agent 与技能",
+      "url": "https://github.com/mattpocock/skills"
+    },
+    {
+      "rank": 6,
+      "repo": "BitterSecurity/Decepticon",
+      "owner": "BitterSecurity",
+      "name": "Decepticon",
+      "language": "Python",
+      "stars_today": 2614,
+      "stars_total": 18259,
+      "description": "Autonomous Hacking Agent for Red Team",
+      "theme": "AI Agent 与技能",
+      "url": "https://github.com/BitterSecurity/Decepticon"
+    },
+    {
+      "rank": 7,
+      "repo": "Zaneris/passenger",
+      "owner": "Zaneris",
+      "name": "passenger",
+      "language": "C#",
+      "stars_today": 523,
+      "stars_total": 1967,
+      "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+      "theme": "AI Agent 与技能",
+      "url": "https://github.com/Zaneris/passenger"
+    },
+    {
+      "rank": 8,
+      "repo": "horizon-rust/horizon",
+      "owner": "horizon-rust",
+      "name": "horizon",
+      "language": "Rust",
+      "stars_today": 1040,
+      "stars_total": 14950,
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "theme": "其他",
+      "url": "https://github.com/horizon-rust/horizon"
+    },
+    {
+      "rank": 9,
+      "repo": "jamwithai/production-agentic-rag-course",
+      "owner": "jamwithai",
+      "name": "production-agentic-rag-course",
+      "language": "Python",
+      "stars_today": 173,
+      "stars_total": 11027,
+      "description": "",
+      "theme": "其他",
+      "url": "https://github.com/jamwithai/production-agentic-rag-course"
+    },
+    {
+      "rank": 10,
+      "repo": "vllm-project/vllm-ascend",
+      "owner": "vllm-project",
+      "name": "vllm-ascend",
+      "language": "Python",
+      "stars_today": 6,
+      "stars_total": 3410,
+      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "theme": "本地模型与推理",
+      "url": "https://github.com/vllm-project/vllm-ascend"
+    },
+    {
+      "rank": 11,
+      "repo": "aquasecurity/trivy",
+      "owner": "aquasecurity",
+      "name": "trivy",
+      "language": "Go",
+      "stars_today": 48,
+      "stars_total": 40576,
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "theme": "其他",
+      "url": "https://github.com/aquasecurity/trivy"
+    },
+    {
+      "rank": 12,
+      "repo": "gofiber/fiber",
+      "owner": "gofiber",
+      "name": "fiber",
+      "language": "Go",
+      "stars_today": 33,
+      "stars_total": 40770,
+      "description": "⚡️ Express inspired web framework written in Go",
+      "theme": "开发者工具",
+      "url": "https://github.com/gofiber/fiber"
+    }
+  ]
+}
