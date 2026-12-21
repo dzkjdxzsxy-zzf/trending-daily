@@ -11,7 +11,7 @@
       "name": "GNM",
       "language": "Python",
       "stars_today": 1240,
-      "stars_total": 4592,
+      "stars_total": 4724,
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "theme": "其他",
       "url": "https://github.com/google/GNM"
@@ -23,7 +23,7 @@
       "name": "knolo-core",
       "language": "JavaScript",
       "stars_today": 327,
-      "stars_total": 915,
+      "stars_total": 945,
       "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
       "theme": "AI Agent 与技能",
       "url": "https://github.com/HiveForensics-AI/knolo-core"
@@ -35,7 +35,7 @@
       "name": "cinetic",
       "language": "TypeScript",
       "stars_today": 1369,
-      "stars_total": 7238,
+      "stars_total": 7370,
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "theme": "AI Agent 与技能",
       "url": "https://github.com/Leonxlnx/cinetic"
@@ -47,7 +47,7 @@
       "name": "ag-ui",
       "language": "TypeScript",
       "stars_today": 57,
-      "stars_total": 23455,
+      "stars_total": 23489,
       "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
       "theme": "前端与界面",
       "url": "https://github.com/ag-ui-protocol/ag-ui"
@@ -59,7 +59,7 @@
       "name": "jcode",
       "language": "Rust",
       "stars_today": 180,
-      "stars_total": 23153,
+      "stars_total": 23177,
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "theme": "AI Agent 与技能",
       "url": "https://github.com/1jehuang/jcode"
@@ -71,7 +71,7 @@
       "name": "ds4",
       "language": "C",
       "stars_today": 202,
-      "stars_total": 25107,
+      "stars_total": 25120,
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "theme": "本地模型与推理",
       "url": "https://github.com/antirez/ds4"
@@ -83,7 +83,7 @@
       "name": "agentic-awesome-skills",
       "language": "Python",
       "stars_today": 613,
-      "stars_total": 52931,
+      "stars_total": 52972,
       "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "theme": "AI Agent 与技能",
       "url": "https://github.com/sickn33/agentic-awesome-skills"
@@ -95,7 +95,7 @@
       "name": "harness2",
       "language": "Python",
       "stars_today": 352,
-      "stars_total": 31102,
+      "stars_total": 31170,
       "description": "",
       "theme": "其他",
       "url": "https://github.com/google-research/harness2"
@@ -107,7 +107,7 @@
       "name": "Claude-Red",
       "language": "Python",
       "stars_today": 188,
-      "stars_total": 13063,
+      "stars_total": 13091,
       "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
       "theme": "安全与情报",
       "url": "https://github.com/SnailSploit/Claude-Red"
@@ -119,7 +119,7 @@
       "name": "anarlog",
       "language": "Rust",
       "stars_today": 533,
-      "stars_total": 11929,
+      "stars_total": 11963,
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "theme": "本地模型与推理",
       "url": "https://github.com/fastrepl/anarlog"
@@ -131,7 +131,7 @@
       "name": "immich",
       "language": "TypeScript",
       "stars_today": 682,
-      "stars_total": 123096,
+      "stars_total": 123140,
       "description": "High performance self-hosted photo and video management solution.",
       "theme": "其他",
       "url": "https://github.com/immich-app/immich"
@@ -143,7 +143,7 @@
       "name": "OpenHack",
       "language": "TypeScript",
       "stars_today": 511,
-      "stars_total": 3136,
+      "stars_total": 3190,
       "description": "The #1 Open Source Pentest Harness",
       "theme": "安全与情报",
       "url": "https://github.com/openhackai/OpenHack"
@@ -155,7 +155,7 @@
       "name": "VoiceStudio",
       "language": "Python",
       "stars_today": 659,
-      "stars_total": 131771,
+      "stars_total": 131882,
       "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
       "theme": "其他",
       "url": "https://github.com/debpalash/VoiceStudio"
