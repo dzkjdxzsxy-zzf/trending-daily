@@ -11,7 +11,7 @@
       "name": "NOCA",
       "language": "Python",
       "stars_today": 2518,
-      "stars_total": 9252,
+      "stars_total": 9453,
       "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "theme": "AI Agent 与技能",
       "url": "https://github.com/NVIDIA/NOCA"
@@ -23,7 +23,7 @@
       "name": "GNM",
       "language": "Python",
       "stars_today": 2312,
-      "stars_total": 8392,
+      "stars_total": 8464,
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "theme": "其他",
       "url": "https://github.com/google/GNM"
@@ -35,7 +35,7 @@
       "name": "3FS",
       "language": "C++",
       "stars_today": 568,
-      "stars_total": 12230,
+      "stars_total": 12272,
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "theme": "本地模型与推理",
       "url": "https://github.com/deepseek-ai/3FS"
@@ -47,7 +47,7 @@
       "name": "skills",
       "language": "Python",
       "stars_today": 117,
-      "stars_total": 26797,
+      "stars_total": 26841,
       "description": "Agent Skills for Google products and technologies",
       "theme": "AI Agent 与技能",
       "url": "https://github.com/google/skills"
@@ -59,7 +59,7 @@
       "name": "agentic-awesome-skills",
       "language": "Python",
       "stars_today": 828,
-      "stars_total": 54292,
+      "stars_total": 54333,
       "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "theme": "AI Agent 与技能",
       "url": "https://github.com/sickn33/agentic-awesome-skills"
@@ -71,7 +71,7 @@
       "name": "Vibe-Trading",
       "language": "Python",
       "stars_today": 838,
-      "stars_total": 42566,
+      "stars_total": 42632,
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "theme": "AI Agent 与技能",
       "url": "https://github.com/HKUDS/Vibe-Trading"
@@ -83,7 +83,7 @@
       "name": "garak",
       "language": "Python",
       "stars_today": 1025,
-      "stars_total": 12606,
+      "stars_total": 12638,
       "description": "the LLM vulnerability scanner",
       "theme": "安全与情报",
       "url": "https://github.com/NVIDIA/garak"
@@ -95,7 +95,7 @@
       "name": "harness2",
       "language": "Python",
       "stars_today": 510,
-      "stars_total": 32569,
+      "stars_total": 32621,
       "description": "",
       "theme": "其他",
       "url": "https://github.com/google-research/harness2"
@@ -107,7 +107,7 @@
       "name": "open-code-review",
       "language": "Go",
       "stars_today": 63,
-      "stars_total": 60076,
+      "stars_total": 60111,
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "theme": "AI Agent 与技能",
       "url": "https://github.com/alibaba/open-code-review"
@@ -119,7 +119,7 @@
       "name": "OpenHack",
       "language": "TypeScript",
       "stars_today": 1089,
-      "stars_total": 5142,
+      "stars_total": 5196,
       "description": "The #1 Open Source Pentest Harness",
       "theme": "安全与情报",
       "url": "https://github.com/openhackai/OpenHack"
@@ -131,7 +131,7 @@
       "name": "Skills",
       "language": "HTML",
       "stars_today": 920,
-      "stars_total": 13256,
+      "stars_total": 13288,
       "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
       "theme": "AI Agent 与技能",
       "url": "https://github.com/MengTo/Skills"
@@ -143,7 +143,7 @@
       "name": "jcode",
       "language": "Rust",
       "stars_today": 338,
-      "stars_total": 23787,
+      "stars_total": 23805,
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "theme": "AI Agent 与技能",
       "url": "https://github.com/1jehuang/jcode"
@@ -155,7 +155,7 @@
       "name": "bootstrap",
       "language": "JavaScript",
       "stars_today": 22,
-      "stars_total": 175457,
+      "stars_total": 175477,
       "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
       "theme": "前端与界面",
       "url": "https://github.com/twbs/bootstrap"
@@ -167,7 +167,7 @@
       "name": "ui-ux-pro-max-skill",
       "language": "Python",
       "stars_today": 432,
-      "stars_total": 167547,
+      "stars_total": 167630,
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "theme": "AI Agent 与技能",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
@@ -179,7 +179,7 @@
       "name": "anarlog",
       "language": "Rust",
       "stars_today": 802,
-      "stars_total": 13354,
+      "stars_total": 13402,
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "theme": "本地模型与推理",
       "url": "https://github.com/fastrepl/anarlog"
@@ -191,7 +191,7 @@
       "name": "pi",
       "language": "TypeScript",
       "stars_today": 321,
-      "stars_total": 128628,
+      "stars_total": 128662,
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "theme": "AI Agent 与技能",
       "url": "https://github.com/earendil-works/pi"
@@ -203,7 +203,7 @@
       "name": "transitions.dev",
       "language": "HTML",
       "stars_today": 127,
-      "stars_total": 7559,
+      "stars_total": 7602,
       "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
       "theme": "AI Agent 与技能",
       "url": "https://github.com/Jakubantalik/transitions.dev"
@@ -215,7 +215,7 @@
       "name": "vite",
       "language": "TypeScript",
       "stars_today": 42,
-      "stars_total": 84843,
+      "stars_total": 84863,
       "description": "Next generation frontend tooling. It's fast!",
       "theme": "前端与界面",
       "url": "https://github.com/vitejs/vite"
@@ -227,7 +227,7 @@
       "name": "cinetic",
       "language": "TypeScript",
       "stars_today": 1949,
-      "stars_total": 10660,
+      "stars_total": 10765,
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "theme": "AI Agent 与技能",
       "url": "https://github.com/Leonxlnx/cinetic"
@@ -239,7 +239,7 @@
       "name": "Deep-Live-Cam",
       "language": "Python",
       "stars_today": 417,
-      "stars_total": 100823,
+      "stars_total": 100907,
       "description": "real time face swap and one-click video deepfake with only a single image",
       "theme": "其他",
       "url": "https://github.com/hacksider/Deep-Live-Cam"
