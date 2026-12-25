@@ -307,8 +307,9 @@ def render_digest(data: dict) -> str:
         "",
         f"> 收录 **{len(repos)}** 个项目 ｜ 今日合计 **+{total:,}** star ｜ 数据来源 github.com/trending 日榜",
         "",
-        "[← 返回排行榜](../README.md) · [全部历史](index.md) · "
-        f"[原始 JSON](../data/{date}.json)",
+        "[← 返回排行榜](https://github.com/dzkjdxzsxy-zzf/trending-daily) · "
+        "[全部历史](https://dzkjdxzsxy-zzf.github.io/trending-daily/) · "
+        f"[原始 JSON](https://github.com/dzkjdxzsxy-zzf/trending-daily/blob/main/data/{date}.json)",
         "",
         "---",
         "",
@@ -370,13 +371,16 @@ def rebuild_docs() -> int:
         "",
         f"共 **{len(rows)}** 天记录 ｜ 最新：{rows[-1][0] if rows else '—'}",
         "",
-        "[← 返回排行榜](../README.md)",
+        "[← 返回排行榜](https://github.com/dzkjdxzsxy-zzf/trending-daily)",
         "",
         "| 日期 | 项目数 | 今日 +star | 链接 |",
         "| :--- | ---: | ---: | :--- |",
     ]
     for date, count, total in reversed(rows):
-        lines.append(f"| {date} | {count} | +{total:,} | [简报]({date}.md) · [JSON](../data/{date}.json) |")
+        lines.append(
+            f"| {date} | {count} | +{total:,} | [简报]({date}.md) · "
+            f"[JSON](https://github.com/dzkjdxzsxy-zzf/trending-daily/blob/main/data/{date}.json) |"
+        )
     lines += ["", "---", "", "<sub>由 trending-daily 自动生成</sub>", ""]
     (DOCS_DIR / "index.md").write_text("\n".join(lines), encoding="utf-8")
     return len(rows)
