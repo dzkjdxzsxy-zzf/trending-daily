@@ -9,8 +9,8 @@
 
 </div>
 
-> 每天 UTC 00:30 自动抓取 github.com/trending 日榜，结构化存档，历史可在 `data/` 查看。
-> 每项带主题标签，按主题聚合的视图见下方「主题聚类」。
+> 每天自动抓取 github.com/trending 日榜，结构化存档：历史 JSON 在 `data/`，每日简报在 `docs/`。
+> 每项带主题标签，按主题聚合的视图见下方「主题聚类」；Agent 可通过 MCP server 或 `SKILL.md` 查询。
 
 ---
 
@@ -50,15 +50,17 @@
 
 ---
 
-## 本周回顾
+## 最近 7 天
 
-- [2026-12-25](data/2026-12-25.json)
-- [2026-12-24](data/2026-12-24.json)
-- [2026-12-23](data/2026-12-23.json)
-- [2026-12-22](data/2026-12-22.json)
-- [2026-12-21](data/2026-12-21.json)
-- [2026-12-20](data/2026-12-20.json)
-- [2026-12-19](data/2026-12-19.json)
+- [2026-12-25](docs/2026-12-25.md) · [JSON](data/2026-12-25.json)
+- [2026-12-24](docs/2026-12-24.md) · [JSON](data/2026-12-24.json)
+- [2026-12-23](docs/2026-12-23.md) · [JSON](data/2026-12-23.json)
+- [2026-12-22](docs/2026-12-22.md) · [JSON](data/2026-12-22.json)
+- [2026-12-21](docs/2026-12-21.md) · [JSON](data/2026-12-21.json)
+- [2026-12-20](docs/2026-12-20.md) · [JSON](data/2026-12-20.json)
+- [2026-12-19](docs/2026-12-19.md) · [JSON](data/2026-12-19.json)
+
+> 完整归档：[docs/index.md](docs/index.md)
 
 ---
 
@@ -69,6 +71,8 @@
 ```json
 {"mcpServers":{"trending-daily":{"command":"python","args":["scripts/mcp_server.py"]}}}
 ```
+
+也可以把本仓库作为 Agent Skill 使用，见 [SKILL.md](SKILL.md)。
 
 ---
 

@@ -18,6 +18,7 @@ import urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
+DOCS_DIR = ROOT / "docs"
 UA = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
     "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
@@ -215,8 +216,8 @@ def render_readme(today: str, repos: list[dict], history: list[str]) -> str:
         "",
         "</div>",
         "",
-        "> 每天 UTC 00:30 自动抓取 github.com/trending 日榜，结构化存档，历史可在 `data/` 查看。",
-        "> 每项带主题标签，按主题聚合的视图见下方「主题聚类」。",
+        "> 每天自动抓取 github.com/trending 日榜，结构化存档：历史 JSON 在 `data/`，每日简报在 `docs/`。",
+        "> 每项带主题标签，按主题聚合的视图见下方「主题聚类」；Agent 可通过 MCP server 或 `SKILL.md` 查询。",
         "",
         "---",
         "",
@@ -256,12 +257,15 @@ def render_readme(today: str, repos: list[dict], history: list[str]) -> str:
         "",
         "---",
         "",
-        "## 本周回顾",
+        "## 最近 7 天",
         "",
     ]
     if history:
         for d in history[-7:][::-1]:
-            lines.append(f"- [{d}](data/{d}.json)")
+            lines.append(f"- [{d}](docs/{d}.md) · [JSON](data/{d}.json)")
+        if len(history) > 7:
+            lines.append("")
+            lines.append("> 完整归档：[docs/index.md](docs/index.md)")
     else:
         lines.append("- 暂无历史数据")
 
@@ -277,6 +281,8 @@ def render_readme(today: str, repos: list[dict], history: list[str]) -> str:
         "{\"mcpServers\":{\"trending-daily\":{\"command\":\"python\",\"args\":[\"scripts/mcp_server.py\"]}}}",
         "```",
         "",
+        "也可以把本仓库作为 Agent Skill 使用，见 [SKILL.md](SKILL.md)。",
+        "",
         "---",
         "",
         '<div align="center">',
@@ -285,6 +291,94 @@ def render_readme(today: str, repos: list[dict], history: list[str]) -> str:
         "",
     ]
     return "\n".join(lines)
+
+
+def render_digest(data: dict) -> str:
+    """把单日数据渲染成一份可直接阅读的日报（docs/YYYY-MM-DD.md）。"""
+    date = data.get("date", "")
+    repos = data.get("repositories", [])
+    for r in repos:
+        r["theme"] = r.get("theme") or classify(r["repo"], r.get("description", ""))
+    total = sum(r.get("stars_today", 0) for r in repos)
+
+    lines = [
+        f"# GitHub Trending 日报 · {date}",
+        "",
+        f"> 收录 **{len(repos)}** 个项目 ｜ 今日合计 **+{total:,}** star ｜ 数据来源 github.com/trending 日榜",
+        "",
+        "[← 返回排行榜](../README.md) · [全部历史](index.md) · "
+        f"[原始 JSON](../data/{date}.json)",
+        "",
+        "---",
+        "",
+        "## 今日榜单",
+        "",
+        "| # | 项目 | 语言 | 今日 +star | 总星 | 主题 | 一句话 |",
+        "| :-: | :--- | :--- | ---: | ---: | :--- | :--- |",
+    ]
+    for r in repos:
+        lang = LANG_DISPLAY.get(r.get("language", ""), r.get("language", "")) or "—"
+        desc = r.get("description", "").replace("|", "\\|")
+        if len(desc) > 140:
+            desc = desc[:137] + "…"
+        lines.append(
+            f'| {r.get("rank", "")} | [**{r["name"]}**]({r["url"]})<br/><sub>{r["owner"]}</sub> '
+            f'| {lang} | +{r["stars_today"]:,} | {r.get("stars_total", 0):,} | {r["theme"]} | {desc} |'
+        )
+
+    groups = group_by_theme(repos)
+    lines += [
+        "",
+        "---",
+        "",
+        "## 主题聚类",
+        "",
+        "| 主题 | 项目数 | 今日 +star | 项目 |",
+        "| :--- | ---: | ---: | :--- |",
+    ]
+    for g in groups:
+        names = "、".join(f'[{r["repo"]}]({r["url"]})' for r in g["repos"])
+        lines.append(f'| **{g["theme"]}** | {g["count"]} | +{g["stars_today"]:,} | {names} |')
+
+    lines += [
+        "",
+        "---",
+        "",
+        "<sub>由 trending-daily 自动生成</sub>",
+        "",
+    ]
+    return "\n".join(lines)
+
+
+def rebuild_docs() -> int:
+    """根据 data/ 下的所有存档重建 docs/ 日报与索引。"""
+    DOCS_DIR.mkdir(exist_ok=True)
+    rows = []
+    for p in sorted(DATA_DIR.glob("*.json")):
+        try:
+            d = json.loads(p.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            continue
+        (DOCS_DIR / f"{p.stem}.md").write_text(render_digest(d), encoding="utf-8")
+        rows.append(
+            (p.stem, d.get("count", len(d.get("repositories", []))), d.get("total_stars_today", 0))
+        )
+
+    lines = [
+        "# GitHub Trending 每日简报 · 归档",
+        "",
+        f"共 **{len(rows)}** 天记录 ｜ 最新：{rows[-1][0] if rows else '—'}",
+        "",
+        "[← 返回排行榜](../README.md)",
+        "",
+        "| 日期 | 项目数 | 今日 +star | 链接 |",
+        "| :--- | ---: | ---: | :--- |",
+    ]
+    for date, count, total in reversed(rows):
+        lines.append(f"| {date} | {count} | +{total:,} | [简报]({date}.md) · [JSON](../data/{date}.json) |")
+    lines += ["", "---", "", "<sub>由 trending-daily 自动生成</sub>", ""]
+    (DOCS_DIR / "index.md").write_text("\n".join(lines), encoding="utf-8")
+    return len(rows)
 
 
 def main() -> int:
@@ -318,8 +412,9 @@ def main() -> int:
     (ROOT / "README.md").write_text(
         render_readme(today, repos, history), encoding="utf-8"
     )
+    day_count = rebuild_docs()
 
-    print(f"OK {today}: {len(repos)} repos, +{payload['total_stars_today']:,} stars")
+    print(f"OK {today}: {len(repos)} repos, +{payload['total_stars_today']:,} stars; docs rebuilt ({day_count} days)")
     if repos:
         print(f"top1: {repos[0]['repo']} (+{repos[0]['stars_today']:,})")
     return 0

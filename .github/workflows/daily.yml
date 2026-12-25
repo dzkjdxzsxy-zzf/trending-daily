@@ -2,8 +2,9 @@ name: Daily Trending Update
 
 on:
   schedule:
-    # UTC 00:30 = 北京时间 08:30
-    - cron: "30 0 * * *"
+    # GitHub 的 schedule 经常延迟数小时；每 2 小时补一次，
+    # 当天快照已存在时自动跳过，避免重复 commit。
+    - cron: "30 0,2,4,6,8,10,12,14,16,18,20,22 * * *"
   workflow_dispatch:
 
 permissions:
@@ -27,7 +28,18 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Check whether today's snapshot already exists
+        id: check
+        run: |
+          TODAY=$(date -u +%Y-%m-%d)
+          if [ -f "data/$TODAY.json" ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Fetch trending
+        if: steps.check.outputs.skip != 'true' || github.event_name == 'workflow_dispatch'
         run: python scripts/fetch.py daily
 
       - name: Commit changes
