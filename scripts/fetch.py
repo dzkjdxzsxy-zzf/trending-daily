@@ -213,6 +213,7 @@ def render_readme(today: str, repos: list[dict], history: list[str]) -> str:
         "",
         '<a href="https://github.com/dzkjdxzsxy-zzf/trending-daily/actions"><img src="https://img.shields.io/badge/updated-daily-58a6ff?style=flat-square" /></a>',
         '<img src="https://img.shields.io/github/last-commit/dzkjdxzsxy-zzf/trending-daily?style=flat-square&color=58a6ff" />',
+        '<a href="https://dzkjdxzsxy-zzf.github.io/trending-daily/"><img src="https://img.shields.io/badge/online-docs-58a6ff?style=flat-square" /></a>',
         "",
         "</div>",
         "",
