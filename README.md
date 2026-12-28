@@ -2,7 +2,7 @@
 
 # GitHub Trending · 每日榜
 
-**2026-12-27** ｜ 收录 15 个项目 ｜ 今日合计 **+9,356** star
+**2026-12-28** ｜ 收录 13 个项目 ｜ 今日合计 **+9,501** star
 
 <a href="https://github.com/dzkjdxzsxy-zzf/trending-daily/actions"><img src="https://img.shields.io/badge/updated-daily-58a6ff?style=flat-square" /></a>
 <img src="https://img.shields.io/github/last-commit/dzkjdxzsxy-zzf/trending-daily?style=flat-square&color=58a6ff" />
@@ -19,21 +19,19 @@
 
 | # | 项目 | 语言 | 今日 | 总星 | 主题 | 一句话 |
 | :-: | :--- | :--- | ---: | ---: | :--- | :--- |
-| 1 | [**Horizon**](https://github.com/Thysrael/Horizon)<br/><sub>Thysrael</sub> | Python | +1,276 | 19,929 | 其他 | 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. \| 用 AI 构建你专属的新闻雷达 |
-| 2 | [**agent-sprite-forge**](https://github.com/0x0funky/agent-sprite-forge)<br/><sub>0x0funky</sub> | Python | +512 | 8,220 | AI Agent 与技能 | Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can pla… |
-| 3 | [**ui-ux-pro-max-skill**](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)<br/><sub>nextlevelbuilder</sub> | Python | +1,299 | 173,267 | AI Agent 与技能 | An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. |
-| 4 | [**or-tools**](https://github.com/google/or-tools)<br/><sub>google</sub> | C++ | +207 | 15,467 | 其他 | Google's Operations Research tools: |
-| 5 | [**reverse-api-engineer**](https://github.com/kalil0321/reverse-api-engineer)<br/><sub>kalil0321</sub> | Python | +1,380 | 13,231 | 其他 | Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. |
-| 6 | [**claude-code-action**](https://github.com/anthropics/claude-code-action)<br/><sub>anthropics</sub> | TypeScript | +253 | 11,081 | 其他 |  |
-| 7 | [**openui**](https://github.com/thesysdev/openui)<br/><sub>thesysdev</sub> | TypeScript | +938 | 26,975 | 前端与界面 | The Open Standard for Generative UI |
-| 8 | [**open-code-review**](https://github.com/alibaba/open-code-review)<br/><sub>alibaba</sub> | Go | +433 | 61,992 | AI Agent 与技能 | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: determinis… |
-| 9 | [**demolab**](https://github.com/google-gemini/demolab)<br/><sub>google-gemini</sub> | JavaScript | +740 | 10,894 | AI Agent 与技能 | Skills, prompts, and scripts used to build and reproduce Gemini model demos |
-| 10 | [**future-agi**](https://github.com/future-agi/future-agi)<br/><sub>future-agi</sub> | Python | +906 | 6,612 | AI Agent 与技能 | Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tr… |
-| 11 | [**linkedin-skills**](https://github.com/sergebulaev/linkedin-skills)<br/><sub>sergebulaev</sub> | Python | +71 | 7,404 | AI Agent 与技能 | Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft… |
-| 12 | [**astryx**](https://github.com/meta/astryx)<br/><sub>meta</sub> | TypeScript | +183 | 37,909 | AI Agent 与技能 | An open source design system that's fully customizable and agent ready |
-| 13 | [**Rxinns-video-museum**](https://github.com/RxinnotRstar/Rxinns-video-museum)<br/><sub>RxinnotRstar</sub> | JavaScript | +930 | 6,443 | 其他 | 收录某些奇怪的视频。 |
-| 14 | [**MinerU**](https://github.com/opendatalab/MinerU)<br/><sub>opendatalab</sub> | Python | +71 | 86,529 | AI Agent 与技能 | Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workfl… |
-| 15 | [**pi-web**](https://github.com/agegr/pi-web)<br/><sub>agegr</sub> | TypeScript | +157 | 9,374 | AI Agent 与技能 | Web UI for the pi coding agent |
+| 1 | [**Horizon**](https://github.com/Thysrael/Horizon)<br/><sub>Thysrael</sub> | Python | +1,579 | 21,002 | 其他 | 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. \| 用 AI 构建你专属的新闻雷达 |
+| 2 | [**agent-sprite-forge**](https://github.com/0x0funky/agent-sprite-forge)<br/><sub>0x0funky</sub> | Python | +770 | 8,954 | AI Agent 与技能 | Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can pla… |
+| 3 | [**Agent-Reach**](https://github.com/Panniantong/Agent-Reach)<br/><sub>Panniantong</sub> | Python | +1,913 | 126,647 | AI Agent 与技能 | Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibil… |
+| 4 | [**linkedin-skills**](https://github.com/sergebulaev/linkedin-skills)<br/><sub>sergebulaev</sub> | Python | +675 | 8,036 | AI Agent 与技能 | Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft… |
+| 5 | [**or-tools**](https://github.com/google/or-tools)<br/><sub>google</sub> | C++ | +649 | 15,943 | 其他 | Google's Operations Research tools: |
+| 6 | [**MinerU**](https://github.com/opendatalab/MinerU)<br/><sub>opendatalab</sub> | Python | +963 | 87,155 | AI Agent 与技能 | Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workfl… |
+| 7 | [**demolab**](https://github.com/google-gemini/demolab)<br/><sub>google-gemini</sub> | JavaScript | +504 | 11,291 | AI Agent 与技能 | Skills, prompts, and scripts used to build and reproduce Gemini model demos |
+| 8 | [**whisper**](https://github.com/openai/whisper)<br/><sub>openai</sub> | Python | +204 | 116,275 | 其他 | Robust Speech Recognition via Large-Scale Weak Supervision |
+| 9 | [**Moltskin-Browser**](https://github.com/yushui2022/Moltskin-Browser)<br/><sub>yushui2022</sub> | Python | +227 | 1,141 | AI Agent 与技能 | Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local … |
+| 10 | [**everything**](https://github.com/HeyPuter/everything)<br/><sub>HeyPuter</sub> | JavaScript | +1,529 | 14,416 | 其他 | We're rebuilding and open-sourcing the world’s software from scratch. |
+| 11 | [**pi-web**](https://github.com/agegr/pi-web)<br/><sub>agegr</sub> | TypeScript | +200 | 9,511 | AI Agent 与技能 | Web UI for the pi coding agent |
+| 12 | [**lusor**](https://github.com/lusor-ai/lusor)<br/><sub>lusor-ai</sub> | TypeScript | +58 | 1,718 | AI Agent 与技能 | Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale. |
+| 13 | [**warp**](https://github.com/NVIDIA/warp)<br/><sub>NVIDIA</sub> | Python | +230 | 8,066 | 开发者工具 | A Python framework for GPU-accelerated simulation, robotics, and machine learning. |
 
 ---
 
@@ -41,21 +39,21 @@
 
 | 主题 | 项目数 | 今日 +star | 项目 |
 | :--- | ---: | ---: | :--- |
-| **AI Agent 与技能** | 9 | +4,372 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)、[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)、[alibaba/open-code-review](https://github.com/alibaba/open-code-review)、[google-gemini/demolab](https://github.com/google-gemini/demolab)、[future-agi/future-agi](https://github.com/future-agi/future-agi)、[sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills)、[meta/astryx](https://github.com/meta/astryx)、[opendatalab/MinerU](https://github.com/opendatalab/MinerU)、[agegr/pi-web](https://github.com/agegr/pi-web) |
-| **其他** | 5 | +4,046 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon)、[google/or-tools](https://github.com/google/or-tools)、[kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)、[anthropics/claude-code-action](https://github.com/anthropics/claude-code-action)、[RxinnotRstar/Rxinns-video-museum](https://github.com/RxinnotRstar/Rxinns-video-museum) |
-| **前端与界面** | 1 | +938 | [thesysdev/openui](https://github.com/thesysdev/openui) |
+| **AI Agent 与技能** | 8 | +5,310 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)、[Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)、[sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills)、[opendatalab/MinerU](https://github.com/opendatalab/MinerU)、[google-gemini/demolab](https://github.com/google-gemini/demolab)、[yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser)、[agegr/pi-web](https://github.com/agegr/pi-web)、[lusor-ai/lusor](https://github.com/lusor-ai/lusor) |
+| **其他** | 4 | +3,961 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon)、[google/or-tools](https://github.com/google/or-tools)、[openai/whisper](https://github.com/openai/whisper)、[HeyPuter/everything](https://github.com/HeyPuter/everything) |
+| **开发者工具** | 1 | +230 | [NVIDIA/warp](https://github.com/NVIDIA/warp) |
 
 ---
 
 ## 最近 7 天
 
+- [2026-12-28](docs/2026-12-28.md) · [JSON](data/2026-12-28.json)
 - [2026-12-27](docs/2026-12-27.md) · [JSON](data/2026-12-27.json)
 - [2026-12-26](docs/2026-12-26.md) · [JSON](data/2026-12-26.json)
 - [2026-12-25](docs/2026-12-25.md) · [JSON](data/2026-12-25.json)
 - [2026-12-24](docs/2026-12-24.md) · [JSON](data/2026-12-24.json)
 - [2026-12-23](docs/2026-12-23.md) · [JSON](data/2026-12-23.json)
 - [2026-12-22](docs/2026-12-22.md) · [JSON](data/2026-12-22.json)
-- [2026-12-21](docs/2026-12-21.md) · [JSON](data/2026-12-21.json)
 
 > 完整归档：[docs/index.md](docs/index.md)
 
