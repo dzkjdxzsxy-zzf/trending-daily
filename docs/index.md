@@ -1,11 +1,12 @@
 # GitHub Trending 每日简报 · 归档
 
-共 **19** 天记录 ｜ 最新：2026-12-30
+共 **20** 天记录 ｜ 最新：2026-12-31
 
 [← 返回排行榜](https://github.com/dzkjdxzsxy-zzf/trending-daily)
 
 | 日期 | 项目数 | 今日 +star | 链接 |
 | :--- | ---: | ---: | :--- |
+| 2026-12-31 | 16 | +17,262 | [简报](2026-12-31.md) · [JSON](https://github.com/dzkjdxzsxy-zzf/trending-daily/blob/main/data/2026-12-31.json) |
 | 2026-12-30 | 11 | +12,696 | [简报](2026-12-30.md) · [JSON](https://github.com/dzkjdxzsxy-zzf/trending-daily/blob/main/data/2026-12-30.json) |
 | 2026-12-29 | 11 | +12,682 | [简报](2026-12-29.md) · [JSON](https://github.com/dzkjdxzsxy-zzf/trending-daily/blob/main/data/2026-12-29.json) |
 | 2026-12-28 | 13 | +9,501 | [简报](2026-12-28.md) · [JSON](https://github.com/dzkjdxzsxy-zzf/trending-daily/blob/main/data/2026-12-28.json) |
